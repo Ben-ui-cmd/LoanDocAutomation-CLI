@@ -80,8 +80,8 @@ blank signature or crashing.
 ## Installation
 
 ```powershell
-git clone https://github.com/Ben-ui-cmd/cli-loan-doc-automation.git
-cd cli-loan-doc-automation
+git clone https://github.com/Ben-ui-cmd/LoanDocAutomation-CLI.git
+cd LoanDocAutomation-CLI
 python -m pip install -r requirements.txt
 ```
 
